@@ -112,6 +112,7 @@
             btnReturn.TabIndex = 8;
             btnReturn.Text = "&Return";
             btnReturn.UseVisualStyleBackColor = true;
+            btnReturn.Click += btnReturn_Click;
             // 
             // Form2
             // 
@@ -129,7 +130,7 @@
             Controls.Add(label1);
             Name = "Form2";
             Text = "Add-On Price Settings";
-            Load += Form2_Load;
+            Shown += Form2_Shown;
             ResumeLayout(false);
             PerformLayout();
         }
