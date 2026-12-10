@@ -3,9 +3,13 @@ namespace B_Frary_CarDealership
 {
     public partial class Form1 : Form
     {
+        // part 1
         //this is used in multiple procedures so must be class leve
-        private string add_On_Type;
+      
+       private string add_On_Type;
         // declaring the second Form object
+
+        //part 2
         private Form2 settingsForm;
 
         private string CarTransOutput = "CarTransactionOutput.txt";
@@ -13,6 +17,7 @@ namespace B_Frary_CarDealership
         private const int LISTBOX = 1;
         private const int FILE = 2;
         private const int BOTH = 3;
+        
         public Form1()
         {
             InitializeComponent();
@@ -20,7 +25,10 @@ namespace B_Frary_CarDealership
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            // part 1
             rdoStandard.Checked = true;
+
+            //part 2
             // creation of the second Form object
             settingsForm = new Form2();
             StreamReader sr;
@@ -85,6 +93,7 @@ namespace B_Frary_CarDealership
 
         private void btnQuit_Click(object sender, EventArgs e)
         {
+            //part 1
             // add code  from your project 
             DialogResult buttonSelected;
             buttonSelected = MessageBox.Show("Are you sure you want to quit?", "Quitting...",
@@ -97,6 +106,8 @@ namespace B_Frary_CarDealership
 
         private void btnClear_Click(object sender, EventArgs e)
         {
+            // part 1
+           
             txtCarBasePrice.Clear();
             txtCustomerName.Clear();
             lstOutput.Items.Clear();
@@ -107,8 +118,11 @@ namespace B_Frary_CarDealership
 
         private void btnCalculate_Click(object sender, EventArgs e)
         {
+            // part 1
             decimal baseCarPrice;
             string customerName;
+
+            // part 2
             bool isBasePriceValid = false;
 
             // 
@@ -126,7 +140,7 @@ namespace B_Frary_CarDealership
             }
 
         }
-
+        // part 2
         private void outputMsg(string msg, int type)
         {
             StreamWriter sw;
@@ -147,6 +161,7 @@ namespace B_Frary_CarDealership
 
             }
         }
+        //part 1
         private void rdoStandard_CheckedChanged(object sender, EventArgs e)
         {
             if (rdoStandard.Checked)
@@ -178,9 +193,6 @@ namespace B_Frary_CarDealership
             settingsForm.ShowDialog();
         }
 
-        private void txtCarBasePrice_TextChanged(object sender, EventArgs e)
-        {
-            txtCarBasePrice.BackColor = Color.Beige;
-        }
+       
     }
 }

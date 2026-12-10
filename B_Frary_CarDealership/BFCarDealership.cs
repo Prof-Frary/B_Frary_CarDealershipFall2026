@@ -8,6 +8,7 @@ namespace B_Frary_CarDealership
     
     internal class BFCarDealership
     {
+        // part 1
         public const string STANDARD = "Standard";
         public const string EXTRAS = "Extras";
         public const string LUXURY = "Luxury";
@@ -15,6 +16,8 @@ namespace B_Frary_CarDealership
 
         public string CustomerName { get; set; }
         public decimal BaseCarPrice { get; set; }
+
+        //part 2
         public decimal AddOnPrice { get; set; }
         public decimal TotalPrice { get; set; }
         public static decimal StandardAddOnPrice { get; set; }

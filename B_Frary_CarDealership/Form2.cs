@@ -14,7 +14,9 @@ namespace B_Frary_CarDealership
         {
             InitializeComponent();
         }
-        public string AddOnPricesFile = "AddOnPrices1.txt";
+
+        // part 2
+        public string AddOnPricesFile = "AddOnPrices.txt";
         
 
         private void btnReturn_Click(object sender, EventArgs e)
